@@ -16,6 +16,3 @@ Contributors: Ted Yeung, Duncan Bakke, Isabella Murrell, Homayoon Zarshenas, Tho
 
 
 
-***
-
-Musculoskeletal Modelling Group, Auckland Bioengineering Institute.
