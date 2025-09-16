@@ -7,9 +7,11 @@ Contributors: Ted Yeung, Duncan Bakke, Isabella Murrell, Homayoon Zarshenas, Tho
 
 # Useful Utilities
 
-# OpenSim Helpers
+## General
 
-# Optical Mocap Helpers
+## OpenSim Helpers
+
+## Optical Mocap Helpers
 
 
 
